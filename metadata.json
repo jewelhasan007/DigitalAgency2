@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Agency Platform",
+  "description": "A high-performance digital agency platform with service management, booking systems, and subscription tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
